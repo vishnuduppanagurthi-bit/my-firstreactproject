@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: Arial, sans-serif;
+}
+
+.welcome {
+  background-color: white;
+  padding: 50px;
+  text-align: center;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+}
+
+.welcome h1 {
+  color: #5b4bdb;
+  margin-bottom: 20px;
+  font-size: 35px;
+}
+
+.welcome p {
+  color: #444;
+  margin-bottom: 25px;
+  font-size: 18px;
+}
+
+.welcome button {
+  background-color: #5b4bdb;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.welcome button:hover {
+  background-color: #3726a8;
+}
